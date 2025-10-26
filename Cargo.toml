@@ -1,0 +1,15 @@
+[package]
+name = "audio_streaming"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+audio_samples = { path = "../audio_samples" }
+audio_io = { path = "../audio_io" }
+ndarray = { version = "0.16.1", features = ["rayon"] }
+parking_lot = "0.12.4"
+tokio = { version = "1.47.1", features = ["io-std", "io-util", "net", "time"] }
+bytemuck = "1.23.2"
+crossbeam = "0.8.4"
+thiserror = "2.0.16"
+i24 = { path = "../../i24", features = ["std", "alloc", "serde"] }
